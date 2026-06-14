@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  @keyframes bounceWave {
+    0% {
+      transform: scaleY(0.3);
+    }
+    100% {
+      transform: scaleY(1.1);
+    }
+  }
+}
